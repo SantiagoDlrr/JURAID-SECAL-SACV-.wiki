@@ -2,20 +2,21 @@
 
 ## 📌 Emiliano Luna
 
-![1](https://github.com/user-attachments/assets/40df29fc-30ee-4c47-9768-9cd5de7ec26d)
+![1](https://github.com/user-attachments/assets/40eac600-fe08-489c-b0ab-7096d161ba49)
 
 ## 📌 Santiago de la Riva
 
-![2](https://github.com/user-attachments/assets/0e2990a7-b9b1-4dc1-96b5-f17ea7066664)
+![2](https://github.com/user-attachments/assets/cf8a4d4a-ee6e-433c-a5ec-47e462bf517c)
 
 ## 📌 Alvaro Medina
 
-![3](https://github.com/user-attachments/assets/0dc5affe-f7e7-4b7c-80f6-62cc1b8d32dd)
+![3](https://github.com/user-attachments/assets/1c476f8d-da92-4a6e-9115-f6329bc71540)
 
 ## 📌 Erick Segura
 
-![4](https://github.com/user-attachments/assets/05cf1750-d292-451a-9689-07c9eb90446b)
+![4](https://github.com/user-attachments/assets/1c8d25cf-c5ec-477f-80f4-ae6a2c1920b3)
 
 ## 📌 Christel Gómez
 
-![5](https://github.com/user-attachments/assets/57314375-4307-414a-9799-bebb2e8ebac5)
+![5](https://github.com/user-attachments/assets/d67cd96c-73ef-4da1-843a-0a89ffd626fd)
+
