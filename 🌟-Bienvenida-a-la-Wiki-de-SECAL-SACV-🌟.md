@@ -7,15 +7,9 @@ En SECAL SACV, nuestra misión es brindar servicios de consultoría en cibersegu
 
 # 🛠️ Servicios que Ofrecemos
 *    **Ciberseguridad** 🔒: Implementación de medidas de seguridad para proteger la información sensible, auditorías de seguridad, análisis de vulnerabilidades y más.
-*    **Desarrollo de Aplicaciones Móviles** 📲: Diseño y desarrollo de aplicaciones móviles personalizadas para Android y iOS, optimización del rendimiento y experiencia de usuario.
+*    **Desarrollo de Aplicaciones Móviles** 📲: Diseño y desarrollo de aplicaciones móviles personalizadas para Android, optimización del rendimiento y experiencia de usuario.
 
 # 📚 Recursos Disponibles
-En esta wiki encontrarás información detallada sobre nuestros proyectos, documentación técnica, guías de usuario, y mejores prácticas en ciberseguridad y desarrollo de aplicaciones móviles.
-
-# 📞 Contacto
-Si tienes alguna pregunta o necesitas asistencia, no dudes en contactarnos:
-
-* 📧 **Email**: contacto@secal.com
-* 📞 **Teléfono**: +52 55 1234 5678
+En esta wiki encontrarás información detallada sobre nuestros proyectos, documentación técnica, guías de usuario, y contacto con nuestros desarrolladores.
 
 Gracias por visitar nuestra wiki y confiar en SECAL SACV para tus necesidades de ciberseguridad y desarrollo de aplicaciones móviles.
